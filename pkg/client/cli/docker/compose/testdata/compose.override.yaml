@@ -1,0 +1,10 @@
+services:
+  echo-easy:
+    x-intercept:
+      ports:
+        - proxied:8080
+  remote-echo:
+    x-proxy:
+      name: echo-easy
+  curl-ic:
+    x-connect: {}

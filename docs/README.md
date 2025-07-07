@@ -17,6 +17,7 @@ raw markdown version, more bells and whistles at [telepresence.io](https://telep
 - How do I...
   - [Code and debug an application locally](howtos/engage.md)
   - [Use Telepresence with Docker](howtos/docker.md)
+  - [Telepresence Docker Compose Extensions](howtos/docker-compose.md)
   - [Work with large clusters](howtos/large-clusters.md)
   - [Host a cluster in Docker or a VM](howtos/cluster-in-vm.md)
   - [Use Telepresence with Azure (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/aks/use-telepresence-aks.md)

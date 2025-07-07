@@ -28,6 +28,13 @@ items:
     date: (TBD)
     notes:
       - type: feature
+        title: Support for Docker Compose
+        body: >-
+          Telepresence now supports integration with Docker Compose. It connects to and interacts with cluster resources
+          by utilizing `x-telepresence` extensions within a Docker Compose specification. These extensions configure
+          your local services to effectively act as handlers for Telepresence connections, providing them with the
+          necessary access to the traffic, volumes, and environment of the engaged container.
+      - type: feature
         title: Serve up a web-page with telepresence serve.
         body: >-
           A new `telepresence serve <service>` command was added that starts a web browser on the specified service. The

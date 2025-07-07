@@ -9,6 +9,12 @@ import { Note, Title, Body } from '@site/src/components/ReleaseNotes'
 # Telepresence Release Notes
 ## Version 2.24.0
 <Note>
+	<Title type="feature">Support for Docker Compose</Title>
+	<Body>
+Telepresence now supports integration with Docker Compose. It connects to and interacts with cluster resources by utilizing `x-telepresence` extensions within a Docker Compose specification. These extensions configure your local services to effectively act as handlers for Telepresence connections, providing them with the necessary access to the traffic, volumes, and environment of the engaged container.
+  </Body>
+</Note>
+<Note>
 	<Title type="feature">Serve up a web-page with telepresence serve.</Title>
 	<Body>
 A new `telepresence serve <service>` command was added that starts a web browser on the specified service. The command is especially useful when used in combination with `telepresence connect --docker` because it will then expose the given service on a random port on localhost.

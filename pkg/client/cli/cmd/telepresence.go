@@ -131,6 +131,7 @@ func OnlySubcommands(cmd *cobra.Command, args []string) error {
 
 func WithSubCommands(ctx context.Context) context.Context {
 	return MergeSubCommands(ctx,
+		composeCmd(),
 		configCmd(),
 		connectCmd(),
 		curlCmd(),
