@@ -24,6 +24,8 @@
       link: howtos/engage
     - title: Use Telepresence with Docker
       link: howtos/docker
+    - title: Telepresence Docker Compose Extensions
+      link: howtos/docker-compose
     - title: Work with large clusters
       link: howtos/large-clusters
     - title: Host a cluster in Docker or a VM
